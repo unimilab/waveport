@@ -1,6 +1,6 @@
 # How to prepare a new release
 
-1. Set the version in `pyproject.toml`;
+1. Set the version in `pyproject.toml` and update `CHANGELOG.md`;
 
 2. Commit it;
 
